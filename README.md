@@ -15,6 +15,8 @@ The workbook contains `Three_Way_Match`, `FX_Reconciliation`, `Cost_Sheet`, `Jou
 
 ## Web UI
 
+**Public sample-data demo:** [multi-currency-invoice-reconciliation.streamlit.app](https://multi-currency-invoice-reconciliation.streamlit.app/)
+
 Run the sample-data demo locally:
 
 ```powershell
