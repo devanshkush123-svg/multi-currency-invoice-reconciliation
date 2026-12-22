@@ -1,0 +1,3 @@
+Payment_Ref,Invoice #,Amount_Received_Home,FX_Rate_Applied,Bank_Charges
+PAY-7001,INV-9001,1580.00,1.075,20.00
+PAY-7002,INV-9002,1280.00,1.060,15.00
